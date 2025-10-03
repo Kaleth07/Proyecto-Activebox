@@ -1,0 +1,965 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+.container1 {
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: 2fr auto;
+    justify-content: center;
+    column-gap: 16rem;
+    height: 13vh;
+    align-items: center;
+}
+
+.links {
+    display: flex;
+    gap: 20px;
+}
+
+.links a {
+    text-decoration: none;
+    color: white;
+}
+
+.linea1 {
+    height: 1px;
+    background-color: white;
+    width: auto;
+    grid-column: 1 / 3;
+}
+
+.principal {
+    height: 82vh;
+    display: flex;
+    flex-direction: column;
+    place-items: center;
+    background: linear-gradient(rgba(47, 48, 76, 0.8), rgba(47, 48, 76, 0.8)), url(assets/Layer_34.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.contenido1 {
+    height: 49vh;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    place-items: center;
+    place-content: center;
+    gap: 1rem;
+    color: white;
+}
+
+.contenido1 h1 {
+    font-size: 4rem;
+    font-family: "Raleway";
+}
+
+.contenido1 p {
+    text-align: center;
+    font-size: 1.3rem;
+}
+
+.botonNaranja {
+    background-color: #e84546;
+    color: white;
+    height: 3rem;
+    width: 11rem;
+    margin-top: 30px;
+    border: none;
+    cursor: pointer;
+}
+
+.container2 {
+    display: grid;
+    grid-template-columns: 2fr repeat(3, 2fr) 2fr;
+    grid-template-rows: repeat(2, 4fr);
+    justify-content: center;
+    height: 61vh;
+    row-gap: 3rem;
+    padding: 4rem 0;
+}
+
+.container2 div {
+    display: flex;
+    flex-direction: column;
+    place-items: center;
+    text-align: center;
+    gap: 1rem;
+}
+
+.container2 p {
+    width: 20rem;
+}
+
+.ctnd1 {
+    grid-column: 2/3;
+    grid-row: 2/3;
+}
+
+.ctnd2 {
+    grid-column: 3/4;
+    grid-row: 2/3;
+}
+
+.ctnd3 {
+    grid-column: 4/5;
+    grid-row: 2/3;
+}
+
+.ctnd4 {
+    grid-column: 2/3;
+}
+
+.container3 {
+    display: grid;
+    grid-template-columns: repeat(4, 4fr);
+    grid-template-rows: repeat(2, 3fr);
+    grid-template-areas: "img1 img2 img3 img4" "img5 img6 img7 img8";
+    height: 66vh;
+    gap: 3px;
+}
+
+.imagen1 {
+    grid-area: img1;
+    background-image: url(assets/imagen1.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+    flex-direction: column;
+}
+
+.imagen2 {
+    grid-area: img2;
+    background-image: url(assets/imagen2.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+    flex-direction: column;
+}
+
+.imagen3 {
+    grid-area: img3;
+    background-image: url(assets/imagen3.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+    flex-direction: column;
+}
+
+.imagen4 {
+    grid-area: img4;
+    background-image: url(assets/imagen4.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+    flex-direction: column;
+}
+
+.imagen5 {
+    grid-area: img5;
+    background-image: url(assets/imagen5.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+    flex-direction: column;
+}
+
+.imagen6 {
+    grid-area: img6;
+    background-image: url(assets/imagen6.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+    flex-direction: column;
+}
+
+.imagen7 {
+    grid-area: img7;
+    background-image: url(assets/imagen7.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+    flex-direction: column;
+}
+
+.imagen8 {
+    grid-area: img8;
+    background-image: url(assets/imagen8.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+    flex-direction: column;
+}
+
+.imagen1 p {
+    color: transparent;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.imagen1:hover {
+    background-blend-mode: multiply;
+    background-color: rgba(255, 0, 0, 0.6);
+}
+
+.imagen1:hover .textoFotos {
+    color: white;
+}
+
+.imagen2 p {
+    color: transparent;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.imagen2:hover {
+    background-blend-mode: multiply;
+    background-color: rgba(255, 0, 0, 0.6);
+}
+
+.imagen2:hover .textoFotos {
+    color: white;
+}
+
+.imagen3 p {
+    color: transparent;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.imagen3:hover {
+    background-blend-mode: multiply;
+    background-color: rgba(255, 0, 0, 0.6);
+}
+
+.imagen3:hover .textoFotos {
+    color: white;
+}
+
+
+.imagen4 p {
+    color: transparent;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.imagen4:hover {
+    background-blend-mode: multiply;
+    background-color: rgba(255, 0, 0, 0.6);
+}
+
+.imagen4:hover .textoFotos {
+    color: white;
+}
+
+
+.imagen5 p {
+    color: transparent;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.imagen5:hover {
+    background-blend-mode: multiply;
+    background-color: rgba(255, 0, 0, 0.6);
+}
+
+.imagen5:hover .textoFotos {
+    color: white;
+}
+
+
+.imagen6 p {
+    color: transparent;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.imagen6:hover {
+    background-blend-mode: multiply;
+    background-color: rgba(255, 0, 0, 0.6);
+}
+
+.imagen6:hover .textoFotos {
+    color: white;
+}
+
+
+.imagen7 p {
+    color: transparent;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.imagen7:hover {
+    background-blend-mode: multiply;
+    background-color: rgba(255, 0, 0, 0.6);
+}
+
+.imagen7:hover .textoFotos {
+    color: white;
+}
+
+
+.imagen8 p {
+    color: transparent;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.imagen8:hover {
+    background-blend-mode: multiply;
+    background-color: rgba(255, 0, 0, 0.6);
+}
+
+.imagen8:hover .textoFotos {
+    color: white;
+}
+
+.container4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    gap: 23px;
+}
+
+.tarjeta1, .tarjeta2, .tarjeta3, .tarjeta4 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.logosPerfil {
+    display: flex;
+    gap: 12px;
+}
+
+.logosPerfil img {
+    height: 2vh;
+    width: 1rem;
+    padding: 5px;
+    border: 2px solid #c6c9cc;
+}
+
+.textoPerfil p {
+    font-size: 1rem;
+    color: #696d70;
+}
+
+.tituloPerfil h3 {
+    color: #d94a4a;
+    font-family: "Open Sans";
+}
+
+.tituloPerfil h2 {
+    font-family: "Raleway";
+    font-size: 2rem;
+    font-weight: 100;
+}
+
+.fotoPerfil {
+    background-image: url(assets/Layer\ 30.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 33vh;
+    width: 32vh;
+}
+
+.fotoPerfil.timothy {
+    background-image: url(assets/Layer\ 31.png);
+}
+
+.fotoPerfil.victoria {
+    background-image: url(assets/Layer\ 32.png);
+}
+
+.fotoPerfil.beverly {
+    background-image: url(assets/Layer\ 33.png);
+}
+
+.container5 {
+    display: grid;
+    grid-template-columns: 5fr 5fr;
+    grid-template-areas: "imagen-izquierda contenido-2";
+    height: 50vh;
+    background-color: #523549;
+    color: white;
+}
+
+.imagenIzquierda {
+    grid-area: imagen-izquierda;
+    background-image: url(assets/Layer\ 19.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.contenido2 {
+    display: flex;
+    flex-direction: column;
+    place-items: center;
+    place-content: center;
+    gap: 30px;
+}
+
+.contenido2 p {
+    font-size: 2rem;
+    font-style: italic;
+    font-family: "Cardo";
+}
+
+.textoTestimonio {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.circulo {
+    width: 10px;
+    height: 10px;
+    background-color: #786070;
+    border-radius: 50%;
+    display: inline-block;
+    margin: 0 5px;
+}
+
+.circulo.resaltado {
+    background-color: #ffffff;
+}
+
+
+.container6 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 36vh;
+}
+
+.contenido3 {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    place-items: center;
+    gap: 15px;
+}
+
+.contenido3 h2 {
+    font-family: "Raleway";
+    font-size: 2rem;
+    font-weight: 200;
+}
+
+.contenido3 p {
+    font-family: "Open Sans";
+}
+
+.contenido3 .botonNaranja {
+    background-color: #e84546;
+    color: white;
+    height: 3rem;
+    width: 23rem;
+    margin-top: 30px;
+    border: none;
+    cursor: pointer;
+    font-family: "Raleway";
+}
+
+.container7 {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #3b3f63;
+    align-items: center;
+    height: 25vh;
+}
+
+.container7 h2 {
+    color: white;
+    font-family: "Raleway";
+    font-size: 1rem;
+}
+
+.container7 p {
+    color: #898cab;
+}
+
+.location {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+}
+
+.share {
+    display: flex;
+    flex-direction: column;
+    place-items: center;
+    gap: 1rem;
+}
+
+.imagenesLogos {
+    display: flex;
+    gap: 10px;
+}
+
+.imagenesLogos img {
+    width: 18px;
+    height: 23px;
+    padding: 11px;
+    border: solid 1px white;
+}
+
+.about {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vh;
+    text-align: center;
+    background-color: #313454;
+    font-family: "Raleway";
+    font-size: 0.5rem;
+}
+
+.contenidoFooter h2 {
+    color: #707682;
+    font-weight: 200;
+}
+
+.heart {
+    color: #e6493e;
+}
+
+.textoBlanco {
+    color: white;
+    font-weight: 200;
+}
+
+@media (max-width: 1279px) {
+
+    .container1 {
+        column-gap: 3rem;
+    }
+
+    .links a {
+        font-size: 0.7rem;
+    }
+
+    .contenido1 h1 {
+        font-size: 3rem;
+    }
+
+    .contenido1 p {
+        font-size: 1rem;
+    }
+
+    .container2 {
+        gap: 3rem;
+    }
+
+    .container2 h2 {
+        font-size: 1rem;
+    }
+
+    .container2 p {
+        width: 15rem;
+        font-size: 1rem;
+    }
+
+    .fotoPerfil {
+        width: -webkit-fill-available;
+    }
+
+    .fotoPerfil.timothy {
+        width: -webkit-fill-available;
+    }
+
+    .fotoPerfil.victoria {
+        width: -webkit-fill-available;
+    }
+
+    .fotoPerfil.beverly {
+        width: -webkit-fill-available;
+    }
+
+    .tituloPerfil h3 {
+        font-size: 1rem;
+    }
+
+    .textoPerfil p {
+        font-size: 0.7rem;
+    }
+
+    .contenido2 p {
+        font-size: 1.6rem;
+    }
+
+    .contenido2 h4 {
+        font-size: 0.7rem;
+    }
+
+}
+
+@media (max-width: 920px) {
+
+    .container2 p {
+        width: 12rem;
+        font-size: 0.8rem;
+    }
+
+    .tituloPerfil h2 {
+        font-size: 1rem;
+    }
+
+    .tituloPerfil h3 {
+        font-size: 0.8rem;
+    }
+
+    .textoPerfil p {
+        font-size: 0.6rem;
+    }
+
+    .contenido2 p {
+        font-size: 1.4rem;
+    }
+
+    .contenido2 h4 {
+        font-size: 0.6rem;
+    }
+
+    .circulo {
+        width: 8px;
+        height: 8px;
+    }
+
+    .contenido3 h2 {
+        font-size: 1.5rem;
+    }
+
+    .contenido3 b {
+        font-size: 0.9rem;
+    }
+
+    .contenido3 .botonNaranja {
+        width: 22rem;
+    }
+
+    .container7 p {
+        color: #898cab;
+        font-size: 0.6rem;
+    }
+
+    .imagenesLogos img {
+        width: 15px;
+        height: 14px;
+        padding: 6px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .logo img {
+        height: 1.5rem;
+        width: 7.3rem;
+    }
+
+    .links {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .links a {
+        font-size: 0.6rem;
+    }
+
+    .contenido1 h1 {
+        font-size: 1.8rem;
+    }
+
+    .contenido1 p {
+        font-size: 0.6rem;
+    }
+
+    .botonNaranja {
+        height: 2.4rem;
+        width: 10rem;
+        font-size: 0.7rem;
+    }
+
+    .container2 {
+        gap: 0.5rem;
+    }
+
+    .container2 p {
+        width: 9rem;
+        font-size: 0.7rem;
+    }
+
+    .container2 h2 {
+        font-size: 0.8rem;
+    }
+
+    .imagen1 p {
+        font-size: 0.8rem;
+    }
+
+    .imagen2 p {
+        font-size: 0.8rem;
+    }
+
+    .imagen3 p {
+        font-size: 0.8rem;
+    }
+
+    .imagen4 p {
+        font-size: 0.8rem;
+    }
+
+    .imagen5 p {
+        font-size: 0.8rem;
+    }
+
+    .imagen6 p {
+        font-size: 0.8rem;
+    }
+
+    .imagen7 p {
+        font-size: 0.8rem;
+    }
+
+    .imagen8 p {
+        font-size: 0.8rem;
+    }
+
+    .container4 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        height: 120vh;
+        gap: 7px;
+        padding: 0px 5px;
+    }
+
+    .textoPerfil p {
+        font-size: 0.8rem;
+    }
+
+    .container5 {
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr;
+        grid-template-areas: "imagen-izquierda" "contenido-2";
+        height: 69vh;
+    }
+
+    .contenido2 p {
+        font-size: 1.7rem;
+    }
+
+    .contenido2 h4 {
+        font-size: 0.7rem;
+    }
+
+    .contenido3 h2 {
+        font-size: 2rem;
+    }
+
+    .contenido3 b {
+        font-size: 0.8rem;
+    }
+
+    .contenido3 .botonNaranja {
+        width: 19rem;
+    }
+
+    .container7 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        grid-template-areas: "location about" "share share";
+        height: 27vh;
+    }
+
+    .location {
+        grid-area: location;
+    }
+
+    .share {
+        grid-area: share;
+    }
+
+    .about {
+        grid-area: about;
+    }
+
+}
+
+@media (max-width:480px) {
+
+    .container1 {
+        column-gap: 1rem;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr;
+        grid-template-areas: "imagen-logo imagen-logo" "vinculos vinculos" "linea-blanca linea-blanca";
+    }
+
+    .logo {
+        grid-area: imagen-logo;
+        display: flex;
+        justify-content: center;
+    }
+
+    .links {
+        display: flex;
+        grid-area: vinculos;
+        gap: 4px 10px;
+    }
+
+    .linea1 {
+        grid-area: linea-blanca;
+    }
+
+    .contenido1 h1 {
+        font-size: 1.6rem;
+    }
+
+    .contenido1 p {
+        font-size: 1rem;
+    }
+
+    .container2 {
+        grid-template-rows: repeat(4, 4fr);
+        grid-template-columns: auto repeat(2, 2fr);
+    }
+
+    .ctnd1 {
+        grid-column: 1/3;
+        grid-row: 1/2;
+    }
+
+    .ctnd2 {
+        grid-column: 3/4;
+        grid-row: 1/2;
+
+    }
+
+    .ctnd3 {
+        grid-column: 1/3;
+        grid-row: 2/3;
+    }
+
+    .ctnd4 {
+        grid-column: 3/5;
+        grid-row: 2/3;
+    }
+
+    .ctnd5 {
+        grid-column: 1/3;
+        grid-row: 3/4;
+    }
+
+    .ctnd6 {
+        grid-column: 3/5;
+        grid-column: 3/4;
+    }
+
+    .container3 {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr;
+        grid-template-areas: "img1 img2" "img3 img4" "img5 img6" "img7 img8";
+    }
+
+    .container4 {
+        height: 136vh;
+    }
+
+    .textoPerfil p {
+        font-size: 0.6rem;
+    }
+
+    .logosPerfil img {
+        height: 1rem;
+        width: 1rem;
+    }
+
+    .contenido2 p {
+        font-size: 1.2rem;
+    }
+
+    .contenido2 h4 {
+        font-size: 0.6rem;
+    }
+
+    .circulo {
+        width: 7px;
+        height: 7px;
+    }
+
+    .contenido3 h2 {
+        font-size: 1.5rem;
+    }
+
+    .contenido3 b {
+        font-size: 0.6rem;
+    }
+
+    .contenido3 .botonNaranja {
+        width: 15rem;
+    }
+
+    .container7 p {
+        font-size: 0.5rem;
+    }
+}
